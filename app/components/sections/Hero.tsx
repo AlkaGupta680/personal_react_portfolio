@@ -20,7 +20,7 @@ export default function Hero() {
           />
           <h1 className="text-4xl font-bold">Alka</h1>
           <p className="text-lg text-foreground/80 font-[family-name:var(--font-geist-mono)]">
-          Aspiring Software Development Engineer | Full-Stack Developer | B.Tech ECE Student
+          Software Developer Engineer | Full-Stack Developer 
           </p>
         </AnimatedText>
 
@@ -28,8 +28,8 @@ export default function Hero() {
           className="max-w-2xl text-center sm:text-left"
         >
           <p className="text-foreground/80 leading-relaxed">
-          I'm Alka, a pre-final year B.Tech student majoring in Electronics and Communication Engineering at IGDTUW, Delhi. I’m passionate about software development and actively building my skills in full-stack development and data structures. Currently, I’m seeking opportunities to grow as a Software Development Engineer by working on challenging, real-world projects.
-
+          I'm Alka, completed  B.Tech in Electronics and Communication Engineering at IGDTUW, Delhi in 2026. 
+          I'm a software Developer with a passion for building scalable web applications and working across the full stack.
 
           </p>
         </AnimatedText>

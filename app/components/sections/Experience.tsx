@@ -27,22 +27,31 @@ type Experience = {
 const experiences: Experience[] = [
   {
     id: 1,
-    title: "Web devlopment intern",
-    company: "internshala",
-    period: "June 2024 - August 2024",
-    logo: "/companyicon/company1.png", // Logo image path
+    title: "Software Engineer ",
+    company: "Coding Club India, India",
+    period: "Jan 2026 - Present",
+    logo: "/companyicon/company2.png", // Logo image path
     skills: ["React", "JavaScript", "Node.js" ,"DBMS"], // Skills list
-    description: "This is a sample work description detailing your main responsibilities and achievements in this role."
+    description: "Developed 6 full-stack features using React.js, Node.js and Express.js, delivering each within a 2-week sprint. • Designed 12 RESTful APIs backed by MongoDB, reducing average response time by 30% across 5 high-traffic endpoints. • Implemented JWT authentication and role-based access control for 3 user roles, securing 15+ protected routes. • Strengthened code quality by reviewing 25+ pull requests and writing 40 test cases, reducing production defects by 20%. • Collaborated with a 5-member team in Agile sprints, shipping 4 production releases through Git-based workflows."
   },
-  // {
-  //   id: 2, 
-  //   title: "Example Position 2",
-  //   company: "Example Company 2",
-  //   period: "June 2023 - December 2023",
-  //   logo: "/companyicon/company2.png",
-  //   skills: ["Python", "Django", "PostgreSQL"],
-  //   description: "This is another sample work description. Consider including specific numbers and achievements."
-  // }
+  {
+    id: 2, 
+    title: "Software Development Intern",
+    company: "ProLearnEdu, India",
+    period: "Jul 2025 - Sep 2025",
+    logo: "/companyicon/company22.png",
+    skills: ["React", "JavaScript", "Node.js" ,"DBMS"],
+    description: "Migrated the company website backend to Node.js after reviewing 15+ legacy modules, cutting average page load time by 30% across 8 pages. • Established MongoDB as the primary database by designing 6 collections that stored 2,000+ records with consistent retrieval times. • Resolved 12 front-end defects and refreshed the visual design of 8 pages while maintaining existing application code. • Accelerated release cycles by documenting 10 API routes and testing each in Postman before 3 weekly deployments."
+  },
+{
+    id: 2, 
+    title: "Software Development Intern",
+    company: "ProLearnEdu, India",
+    period: "Jun 2024 -Aug 2024",
+    logo: "/companyicon/company1.png",
+    skills: ["React", "JavaScript", "Node.js" ,"DBMS"],
+    description: "Developed 5 web application features using React.js, Node.js and PHP, shipping each within a 2-week sprint. Jun 2024– Aug 2024 • Designed 10 RESTful APIs and tuned database queries, improving response times by 25% across 3 core endpoints. • Streamlined delivery through weekly code reviews and sprint planning with a 6-member team, merging 20+ pull requests. • Boosted page responsiveness by 20% after refactoring 4 front-end components and validating fixes against 30 test cases."
+  }
 ];
 
 export default function Experience() {

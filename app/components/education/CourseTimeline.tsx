@@ -14,18 +14,8 @@ interface CourseItem {
 const courses: CourseItem[] = [
   {
     date: "2022 - 2026",
-    title: "IGDTUW",
-    description: "Electronics and communication engineering | GPA: 7.5"
-  },
-  {
-    date: "2020-2021",
-    title: "Sarvodaya Kanya vidayala, Delhi",
-    description: "12th with pcmb | Percentage:  86%"
-  },
-  {
-    date: "2018-2019",
-    title: "Sarvodaya Kanya vidayala, Delhi",
-    description: "10th | Percentage: 91%"
+    title: "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi, India",
+    description: "B.tech in Electronics and communication engineering "
   },
   
 ]
